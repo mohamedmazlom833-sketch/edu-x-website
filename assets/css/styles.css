@@ -55,10 +55,10 @@
   --glow-blue: 0 18px 40px -20px rgba(8, 126, 184, 0.55);
   --glow-cyan: 0 14px 34px -14px rgba(56, 197, 229, 0.55);
 
-  /* Type */
-  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-body: 'Ubuntu', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-mono: 'Space Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  /* Type — Plus Jakarta Sans for every role (display, body, code/labels) */
+  --font-display: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
   /* Layout & motion */
   --container: 1280px;

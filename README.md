@@ -60,7 +60,7 @@ Each course has its own page with durations, tuition, skills, four modules (12 m
 - **Catalog tools:** instant search, category filter chips, level filter, sort by most popular / shortest / highest rated / title A–Z, clear-filters, and a clear empty state.
 - **Contact form:** inline validation with error messages, a success panel, and a `mailto:` draft link pre-filled with the visitor’s message.
 - **Accessibility:** skip link, semantic landmarks, one `h1` per page, labelled form controls and buttons, `aria-expanded` / `aria-controls` on accordions and menus, focus trap and Escape/outside-click dismissal in the auth modal, visible focus styles, and reduced-motion support. Animations respect `prefers-reduced-motion`.
-- **Design system:** navy `#08163F`, blue `#087EB8`, cyan `#38C5E5`, teal `#119DB1`, off-white `#F7F8FA`; Space Grotesk headings, Ubuntu body, Space Mono labels; rounded cards and blue/cyan accents. The full reference is in `edu_x_design_system.md`.
+- **Design system:** navy `#08163F`, blue `#087EB8`, cyan `#38C5E5`, teal `#119DB1`, off-white `#F7F8FA`; **Plus Jakarta Sans** for every text role (headings, body, labels, and code); rounded cards and blue/cyan accents. The original color/type reference is in `edu_x_design_system.md` (the typeface has since been switched to Plus Jakarta Sans).
 
 ---
 
@@ -94,7 +94,7 @@ EDU-X/
 │   ├── css/
 │   │   ├── styles.css          All site styles, responsive rules, motion, print
 │   │   └── fonts.css           @font-face declarations for self-hosted fonts
-│   ├── fonts/                  Space Grotesk, Ubuntu, Space Mono (.woff2, Latin subset)
+│   ├── fonts/                  Plus Jakarta Sans variable woff2 (Latin + Latin-ext, normal + italic)
 │   ├── img/
 │   │   ├── logo.png            Full EDU-X logo (header/footer/favicon sources)
 │   │   ├── logo-mark.png       Square logo mark for cards and auth panel
