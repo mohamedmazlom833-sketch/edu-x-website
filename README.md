@@ -2,6 +2,8 @@
 
 A complete, responsive marketing and course-catalog website for **EDU-X**, a fictional programming school. It is built as plain, hand-written HTML, CSS, and JavaScript — no frameworks, no build step, no CDN, and no backend. Double-click `index.html` and the whole site works from your hard drive.
 
+**Live site (GitHub Pages):** https://mohamedmazlom833-sketch.github.io/edu-x-website/
+
 ---
 
 ## Quick start
