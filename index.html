@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDU-X — Learn Programming. Build Your Future.</title>
+  <meta name="description" content="EDU-X is a mentor-led coding academy with eight career-focused programming courses — Python, JavaScript, Web Development, C++, Java, Mobile Apps, Game Development, and AI.">
+  <meta name="theme-color" content="#08163F">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <noscript>
+    <p class="noscript-note">EDU-X works best with JavaScript enabled. Course cards, sign-in, and the placement exam need it; all page content and links still work without it.</p>
+  </noscript>
+
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow eyebrow--light">CODING ACADEMY · BUILT FOR FUTURE ENGINEERS</span>
+          <h1>Learn Programming.<br><span class="text-gradient">Build Your Future.</span></h1>
+          <p class="hero-lead">Master in-demand coding skills with mentor-led courses, browser-based labs, and portfolio projects that prove what you can build — not just what you’ve watched.</p>
+          <div class="hero-actions">
+            <a class="btn btn--cyan btn--lg" href="courses.html">
+              Explore Courses
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--outline-light btn--lg" href="placement-exam.html">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8Z"/></svg>
+              Find Your Starting Level
+            </a>
+          </div>
+          <div class="hero-trust">
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> No experience required</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Learn at your own pace</span>
+            <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Verified certificate</span>
+          </div>
+          <ul class="hero-stats" aria-label="EDU-X at a glance">
+            <li><strong>48,000+</strong><span>Active learners</span></li>
+            <li><strong>8</strong><span>Career tracks</span></li>
+            <li><strong>94%</strong><span>Project completion</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="editor-window">
+            <div class="editor-bar">
+              <span class="editor-dots"><i></i><i></i><i></i></span>
+              <span class="editor-file">edux_track / capstone_api.py</span>
+              <span class="editor-badge">Live Lab</span>
+            </div>
+            <div class="editor-body">
+              <ol class="editor-code">
+                <li><span class="tok-k">from</span> fastapi <span class="tok-k">import</span> FastAPI</li>
+                <li><span class="tok-k">from</span> edux <span class="tok-k">import</span> Mentor, Lab</li>
+                <li></li>
+                <li>app = <span class="tok-f">FastAPI</span>(title=<span class="tok-s">"Career API"</span>)</li>
+                <li></li>
+                <li><span class="tok-f">@app.get</span>(<span class="tok-s">"/tracks/{track}"</span>)</li>
+                <li><span class="tok-k">async def</span> <span class="tok-f">get_track</span>(track: <span class="tok-t">str</span>):</li>
+                <li>&nbsp;&nbsp;&nbsp;&nbsp;lab = <span class="tok-k">await</span> <span class="tok-t">Lab</span>.<span class="tok-f">load</span>(track)</li>
+                <li>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tok-k">return</span> {<span class="tok-s">"track"</span>: track, <span class="tok-s">"projects"</span>: lab.count}</li>
+                <li></li>
+                <li><span class="tok-c"># Ship real projects, not just theory.</span></li>
+                <li>mentor = <span class="tok-t">Mentor</span>.<span class="tok-f">review</span>(app, <span class="tok-n">week</span>=<span class="tok-n">6</span>)</li>
+              </ol>
+            </div>
+            <div class="editor-terminal">
+              <p><span class="tok-p">$</span> pytest -q</p>
+              <p class="tok-ok">✓ 5 passed in 0.42s</p>
+              <p><span class="tok-p">$</span> uvicorn app.main:app</p>
+              <p class="tok-ok">✓ API live at localhost:8000</p>
+            </div>
+          </div>
+          <div class="float-card float-card--streak">
+            <span class="float-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+            <div><strong>12-day streak</strong><span>3 labs completed this week</span></div>
+          </div>
+          <div class="float-card float-card--mentor">
+            <span class="avatar">AT</span>
+            <div><strong>Mentor review · Dr. Aris Thorne</strong><span>“Clean API design — ship it.”</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED TRACKS -->
+    <section class="section" aria-labelledby="tracks-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">CAREER TRACKS</span>
+            <h2 id="tracks-title">Eight tracks. One clear path to shipped work.</h2>
+          </div>
+          <p>From your first line of Python to production AI systems, every track pairs focused lessons with labs, projects, and weekly mentor feedback.</p>
+        </div>
+        <div class="course-grid" id="featured-grid"></div>
+        <div class="section-cta">
+          <a class="link-arrow" href="courses.html">
+            Compare all 8 courses
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY EDU-X -->
+    <section class="section section--alt" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">WHY EDU-X</span>
+          <h2 id="why-title">Built like a modern engineering studio</h2>
+          <p>You don’t learn to code by watching. You learn by building real things, getting sharp feedback, and shipping work you’re proud to show.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card reveal">
+            <span class="benefit-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></span>
+            <h3>Cloud Code Labs</h3>
+            <p>Write and run real code right in your browser. No local setup, no version headaches — just open a lab and start building.</p>
+          </article>
+          <article class="benefit-card reveal" style="--reveal-delay:60ms">
+            <span class="benefit-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <h3>1-on-1 Mentorship</h3>
+            <p>Every learner gets weekly code reviews from working engineers who tell you what’s strong, what’s risky, and what to build next.</p>
+          </article>
+          <article class="benefit-card reveal" style="--reveal-delay:120ms">
+            <span class="benefit-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 13h20"/></svg></span>
+            <h3>Real Portfolio Apps</h3>
+            <p>Finish with deployed, tested projects — APIs, dashboards, mobile apps, and games — that hold up in a technical interview.</p>
+          </article>
+          <article class="benefit-card reveal" style="--reveal-delay:180ms">
+            <span class="benefit-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="m8.2 13.1-1.2 8.4L12 19l5 2.5-1.2-8.4"/></svg></span>
+            <h3>Verified Credentials</h3>
+            <p>Pass your capstone rubric and earn a verified certificate that signals real, demonstrated skill to employers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" aria-labelledby="how-title">
+      <div class="container split-grid">
+        <div class="split-copy reveal">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2 id="how-title">From first lesson to final build in four steps</h2>
+          <p>EDU-X is designed around momentum. Each week gives you one clear concept, one hands-on lab, and feedback that moves you forward.</p>
+          <a class="btn btn--navy btn--lg" href="placement-exam.html">
+            Find your starting level
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+        <ol class="step-list">
+          <li class="step-card reveal">
+            <span class="step-number" aria-hidden="true">01</span>
+            <div>
+              <h3>Check your starting point</h3>
+              <p>Take the free five-question placement exam. You’ll get a level, a recommended track, and explanations for every answer.</p>
+            </div>
+          </li>
+          <li class="step-card reveal" style="--reveal-delay:60ms">
+            <span class="step-number" aria-hidden="true">02</span>
+            <div>
+              <h3>Learn by building</h3>
+              <p>Short video lessons introduce a concept, then a browser lab asks you to use it immediately on something real.</p>
+            </div>
+          </li>
+          <li class="step-card reveal" style="--reveal-delay:120ms">
+            <span class="step-number" aria-hidden="true">03</span>
+            <div>
+              <h3>Get weekly mentor reviews</h3>
+              <p>Submit your code and receive focused, practical feedback from a mentor working in the field.</p>
+            </div>
+          </li>
+          <li class="step-card reveal" style="--reveal-delay:180ms">
+            <span class="step-number" aria-hidden="true">04</span>
+            <div>
+              <h3>Graduate with proof</h3>
+              <p>Ship a capstone, pass its grading rubric, and walk away with a portfolio and a verified certificate.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PLACEMENT EXAM PROMO -->
+    <section class="section section--tight" aria-labelledby="exam-promo-title">
+      <div class="container">
+        <div class="exam-banner reveal">
+          <div>
+            <span class="eyebrow eyebrow--light">FREE · 5 QUESTIONS · ABOUT 2 MINUTES</span>
+            <h2 id="exam-promo-title">Not sure where to start? <span class="text-gradient">Take the placement exam.</span></h2>
+            <p>Answer five quick code questions and get your starting level, a recommended track, and a clear review of every answer — no account needed.</p>
+            <div class="hero-actions">
+              <a class="btn btn--cyan btn--lg" href="placement-exam.html">
+                Take the Placement Exam
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="level-ladder" aria-hidden="true">
+            <div class="level-row">
+              <span class="level-row-dot">01</span>
+              <div><strong>Beginner</strong><span>0–1 correct · Start with Python or JavaScript</span></div>
+            </div>
+            <div class="level-row is-highlight">
+              <span class="level-row-dot">02</span>
+              <div><strong>Intermediate</strong><span>2–3 correct · Move into full-stack, mobile, or systems</span></div>
+            </div>
+            <div class="level-row">
+              <span class="level-row-dot">03</span>
+              <div><strong>Advanced</strong><span>4–5 correct · Go deep with AI or game development</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section--alt" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">STUDENT STORIES</span>
+            <h2 id="stories-title">Learners who shipped their next chapter</h2>
+          </div>
+          <p>They started with curiosity and a laptop. Here’s what they built — and where they are now.</p>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial-card reveal">
+            <div class="star-row" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
+            <blockquote>“The Python track turned me from spreadsheet power-user into a backend engineer. The capstone API I built with my mentor became the first project I talked about in every interview.”</blockquote>
+            <figcaption>
+              <span class="avatar avatar--tone" aria-hidden="true">EV</span>
+              <div><strong>Elena Vance</strong><span>Data Engineer · AI Track</span></div>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card reveal" style="--reveal-delay:70ms">
+            <div class="star-row" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
+            <blockquote>“I’d bounced off online tutorials for years. At EDU-X I finally shipped a real dashboard, learned to debug async code properly, and landed my first frontend role six weeks after graduating.”</blockquote>
+            <figcaption>
+              <span class="avatar avatar--tone" aria-hidden="true">MC</span>
+              <div><strong>Marcus Chen</strong><span>Frontend Developer · Web Track</span></div>
+            </figcaption>
+          </figure>
+          <figure class="testimonial-card reveal" style="--reveal-delay:140ms">
+            <div class="star-row" role="img" aria-label="5 out of 5 stars"><i></i><i></i><i></i><i></i><i></i></div>
+            <blockquote>“The Game Development track is the real deal. Shader work, performance profiling, playtesting — my mentor pushed me until my vertical slice felt like something I’d actually buy. Now I’m a graphics programmer.”</blockquote>
+            <figcaption>
+              <span class="avatar avatar--tone" aria-hidden="true">PN</span>
+              <div><strong>Priya Nair</strong><span>Graphics Programmer · Game Dev</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section section--bottom" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band reveal">
+          <span class="eyebrow eyebrow--light">START TODAY</span>
+          <h2 id="cta-title">Your first project is one lesson away.</h2>
+          <p>Create a free learner account, start with the track that fits, and build something real this week. Enrollments are saved right in this browser.</p>
+          <div class="hero-actions" id="home-final-action">
+            <button type="button" class="btn btn--cyan btn--lg" data-open-auth="signup">
+              Sign Up Free
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="modal-root"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>

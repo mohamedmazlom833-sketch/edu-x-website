@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Placement Exam — Find Your Starting Level — EDU-X</title>
+  <meta name="description" content="Take EDU-X's free five-question placement exam. Get your starting level (Beginner, Intermediate, or Advanced), a recommended programming course, and an explanation for every answer.">
+  <meta name="theme-color" content="#08163F">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/exam.js" defer></script>
+</head>
+<body data-page="exam">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <noscript>
+    <p class="noscript-note">The placement exam needs JavaScript. You can still explore every track on the <a href="courses.html">Courses page</a>.</p>
+  </noscript>
+
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--light">FREE PLACEMENT EXAM</span>
+        <h1>Find your <span class="text-gradient">starting level.</span></h1>
+        <p>Five quick questions on core programming, data structures, async JavaScript, and AI. No account needed — you’ll get a recommended track and an explained answer review at the end.</p>
+        <ul class="exam-meta">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            5 questions · about 2 minutes
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg>
+            Instant recommendation
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>
+            Every answer explained
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="exam-section" aria-label="Placement exam">
+      <div class="container exam-container">
+        <div id="exam-app">
+          <noscript>
+            <div class="exam-card">
+              <h2>Enable JavaScript to take the exam</h2>
+              <p>The exam runs entirely in your browser. Turn on JavaScript and reload this page, or <a href="courses.html">browse all courses</a> instead.</p>
+            </div>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="exam-info" aria-labelledby="levels-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">WHAT YOUR RESULT MEANS</span>
+          <h2 id="levels-title">Three starting points, one clear next step</h2>
+          <p>Your score isn’t a verdict — it’s a placement. Here’s how each result maps to a starting track.</p>
+        </div>
+        <div class="level-grid">
+          <article class="level-card level-card--beginner reveal">
+            <div class="level-card-top">
+              <h3>Beginner</h3>
+              <span class="level-range">0–1 correct</span>
+            </div>
+            <p>You’re at the beginning of your coding journey — and that’s a great place to be. Start with Python or JavaScript to build core syntax, logic, and confidence through short, guided labs.</p>
+            <div class="level-rec">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+              <span>Recommended: <a href="course.html?course=python">Python Programming &amp; Automation</a> · also <a href="course.html?course=javascript">Modern JavaScript &amp; Async Patterns</a></span>
+            </div>
+          </article>
+          <article class="level-card level-card--intermediate reveal" style="--reveal-delay:70ms">
+            <div class="level-card-top">
+              <h3>Intermediate</h3>
+              <span class="level-range">2–3 correct</span>
+            </div>
+            <p>You already understand syntax, loops, and how programs fit together. Level up by building full-stack products, mobile apps, or performance-focused C++ and Java systems.</p>
+            <div class="level-rec">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+              <span>Recommended: <a href="course.html?course=web-development">Full-Stack Web Development</a> · also <a href="course.html?course=mobile-apps">Mobile Apps</a>, <a href="course.html?course=cpp">C++</a>, and <a href="course.html?course=java">Java</a></span>
+            </div>
+          </article>
+          <article class="level-card level-card--advanced reveal" style="--reveal-delay:140ms">
+            <div class="level-card-top">
+              <h3>Advanced</h3>
+              <span class="level-range">4–5 correct</span>
+            </div>
+            <p>Your grasp of architecture, async behavior, and model training is strong. Challenge yourself with AI engineering or game development and ship a capstone that stands out.</p>
+            <div class="level-rec">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+              <span>Recommended: <a href="course.html?course=ai">AI Engineering &amp; Neural Networks</a> · also <a href="course.html?course=game-development">Game Development with Unity &amp; C#</a></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="modal-root"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>

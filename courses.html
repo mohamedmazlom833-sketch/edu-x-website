@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programming Courses — EDU-X</title>
+  <meta name="description" content="Explore eight mentor-led programming courses at EDU-X: Python, JavaScript, Web Development, C++, Java, Mobile Apps, Game Development, and AI Engineering. Filter by category, level, and duration.">
+  <meta name="theme-color" content="#08163F">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/courses.js" defer></script>
+</head>
+<body data-page="courses">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <noscript>
+    <p class="noscript-note">Course search and enrollment need JavaScript. With it off, browse each track directly: Python, JavaScript, Web Development, C++, Java, Mobile Apps, Game Development, and AI.</p>
+  </noscript>
+
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--light">COURSE CATALOG</span>
+        <h1>Find your next <span class="text-gradient">build.</span></h1>
+        <p>Eight career-focused programming tracks, each built around hands-on labs, portfolio projects, and weekly mentor reviews. Filter by category or level to find your fit.</p>
+      </div>
+    </section>
+
+    <!-- MY LEARNING (shown when signed in) -->
+    <section class="my-learning-section" id="my-learning" aria-label="My Learning" hidden>
+      <div class="container" id="my-learning-inner"></div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section catalog-section" aria-labelledby="catalog-title">
+      <div class="container">
+        <h2 class="sr-only" id="catalog-title">All courses</h2>
+
+        <div class="catalog-toolbar" role="search">
+          <div class="search-field">
+            <span class="search-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            </span>
+            <label class="sr-only" for="course-search">Search courses</label>
+            <input id="course-search" type="search" placeholder="Search by language, skill, or tool — e.g. Python, React, APIs" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="toolbar-selects">
+            <div class="select-wrap">
+              <label class="sr-only" for="level-filter">Filter by skill level</label>
+              <select id="level-filter">
+                <option value="all">All levels</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+              </select>
+            </div>
+            <div class="select-wrap">
+              <label class="sr-only" for="sort-filter">Sort courses</label>
+              <select id="sort-filter">
+                <option value="popular">Most popular</option>
+                <option value="rating">Highest rated</option>
+                <option value="shortest">Shortest duration</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn--ghost btn--sm" id="clear-filters" hidden>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+              Clear Filters
+            </button>
+          </div>
+        </div>
+
+        <div class="filter-chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+        <p class="results-line" id="results-count" aria-live="polite">Showing all 8 courses</p>
+
+        <div class="course-grid" id="course-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          </span>
+          <h2>No courses match those filters</h2>
+          <p id="empty-query">Try removing a filter or searching for a different skill.</p>
+          <button type="button" class="btn btn--navy" id="empty-clear">Clear All Filters</button>
+        </div>
+
+        <div class="catalog-help">
+          <div>
+            <span class="eyebrow eyebrow--light">NOT SURE WHICH TRACK FITS?</span>
+            <h2>Let the placement exam point the way.</h2>
+            <p>Five quick questions, about two minutes, and you’ll get a starting level, a recommended track, and an explanation for every answer.</p>
+          </div>
+          <a class="btn btn--cyan btn--lg" href="placement-exam.html">
+            Take the Free Exam
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="modal-root"></div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>
